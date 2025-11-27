@@ -1,0 +1,116 @@
+/* GENERAL STYLING */
+.app {
+  padding: 30px;
+  font-family: Arial, sans-serif;
+  background: gray;
+  min-height: 100vh;
+}
+
+.dark {
+  background: #0a0a0a;
+  color: white;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #d8e4ff;
+  padding: 20px 30px;
+  border-radius: 10px;
+}
+
+.header h1 {
+  color: black;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.dark-btn {
+  background: #4d72ff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* INPUT ROW */
+.task-input {
+  display: flex;
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.task-input input {
+  width: 250px;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #b8b8b8;
+}
+
+.task-input select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #b8b8b8;
+}
+
+.add-btn {
+  background: #4d72ff;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* TASKS */
+.task-container {
+  margin-top: 10px;
+}
+
+.task-card {
+  background: white;
+  border-radius: 12px;
+  padding: 15px 20px;
+  margin-bottom: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-left: 4px solid #4d72ff;
+}
+
+.tag {
+  display: inline-block;
+  padding: 5px 10px;
+  background: #4dffed;
+  color: #004644;
+  border-radius: 6px;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.delete-btn {
+  background: #ff5252;
+  color: white;
+  padding: 7px 15px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.empty-text {
+  text-align: center;
+  color: #666;
+}
+
+.app.dark .task-card {
+  background: #161b22 !important;
+  color: #ffffff !important;
+}
+
+.app.dark .priority {
+  background: #2ea043 !important;
+  color: white !important;
+}
